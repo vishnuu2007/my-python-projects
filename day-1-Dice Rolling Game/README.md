@@ -1,33 +1,25 @@
 # 🎲 Dice Rolling Game
 
-A simple interactive dice rolling game built using Python. Players can roll two dice as many times as they want and exit whenever they choose.
+An interactive Python game that lets players roll any number of virtual dice and keep track of their rolls during a session.
 
 ## ✨ Features
 
-- Rolls two virtual dice.
-- Generates random numbers between 1 and 6.
-- Allows multiple rolls.
-- Handles invalid input.
-- Lets the player exit the game.
+- Roll a user-selected number of dice.
+- Generate random values between 1 and 6.
+- Display dice results as a tuple.
+- Track the number of rolling rounds.
+- Handle invalid yes/no input.
+- Exit the game and display the session count.
 
 ## 🛠️ Technologies Used
 
 - Python 3
-- Random module (built-in)
-
-## 📂 Project Structure
-
-```text
-Dice-Rolling-Game/
-├── Dice_rolling_game.py
-├── README.md
-└── requirements.txt
-```
+- `random` (built-in Python module)
 
 ## 🚀 How to Run
 
 1. Make sure Python 3 is installed.
-2. Download or clone this repository.
+2. Download the project.
 3. Open the project folder in your terminal.
 4. Run the following command.
 
@@ -35,28 +27,32 @@ Dice-Rolling-Game/
 python3 Dice_rolling_game.py
 ```
 
-## 🎮 How to Play
+On Windows, you can also try `python Dice_rolling_game.py`.
 
-- Enter `y` to roll the dice.
-- Enter `n` to exit the game.
-
-### Example Output
+## 🎮 Example Output
 
 ```text
 Do you want to roll the dice? (y/n): y
-(3, 6)
+How many number of dice do you want to be rolled: 3
+(2, 6, 4)
 Do you want to roll the dice? (y/n): n
+The dice were rolled 1 times in this session!
 Thanks for playing!
 ```
 
-## 📚 What I Learned
+## 📚 Concepts Practiced
 
-- Using the `random` module
-- Working with `while` loops
-- Using conditional statements
-- Taking user input
-- Handling invalid input
+- Random number generation
+- While and for loops
+- Conditional statements
+- Lists and tuples
+- User input
+- Counters
 
-## 🌱 Learning Project
+## 🙏 Acknowledgements
 
-This project is part of my daily Python practice journey.
+This project was inspired by Programming with Mosh’s beginner Python projects on YouTube.
+
+## 🌱 Learning Journey
+
+This project is part of my daily Python practice as I work toward building projects independently.
