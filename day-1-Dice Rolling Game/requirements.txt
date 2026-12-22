@@ -1,0 +1,2 @@
+# No external dependencies required.
+# The random module is included with Python.
