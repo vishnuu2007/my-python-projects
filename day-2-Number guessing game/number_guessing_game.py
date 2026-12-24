@@ -1,8 +1,15 @@
 import random
-number_to_guess = random.randint(1, 100)
+min_number = int(input("Enter the minimum number for the guessing range: "))
+max_number  = int(input("Enter the maximum number for the guessing range: "))
+count = 0
+limit = int(input("Enter the maximum number of attempts allowed: "))
+number_to_guess = random.randint(min_number, max_number)
 while True:
-    
-    guess_input = input("Guess a number between 1 and 100: ")
+    if count >= limit:
+        print(f"Sorry, you've used all {limit} attempts. The number was {number_to_guess}.")
+        break
+    count += 1
+    guess_input = input(f"Guess a number between {min_number} and {max_number}: ")
     try:
         guess = int(guess_input)
     except ValueError:
